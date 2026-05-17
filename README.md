@@ -1,0 +1,2 @@
+# wusutech
+Website for pupils
